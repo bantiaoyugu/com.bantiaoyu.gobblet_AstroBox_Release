@@ -28,9 +28,9 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.0.8",
-      "versionCode": 9,
-      "file_name": "com.bantiaoyu.gobblet-1.0.8.rpk",
+      "version": "1.0.9",
+      "file_name": "downloads/com.bantiaoyu.gobblet-1.0.9.rpk",
+      "versionCode": 10,
       "updatelogs": [
         {
           "version": "1.0.8",
@@ -39,9 +39,9 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.8",
-      "versionCode": 9,
-      "file_name": "com.bantiaoyu.gobblet-1.0.8.rpk",
+      "version": "1.0.9",
+      "file_name": "downloads/com.bantiaoyu.gobblet-1.0.9.rpk",
+      "versionCode": 10,
       "updatelogs": [
         {
           "version": "1.0.8",
@@ -50,9 +50,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.8",
-      "versionCode": 9,
-      "file_name": "com.bantiaoyu.gobblet-1.0.8.rpk",
+      "version": "1.0.9",
+      "file_name": "downloads/com.bantiaoyu.gobblet-1.0.9.rpk",
+      "versionCode": 10,
       "updatelogs": [
         {
           "version": "1.0.8",
@@ -61,9 +61,9 @@
       ]
     },
     "xmb11": {
-      "version": "1.0.8",
-      "versionCode": 9,
-      "file_name": "com.bantiaoyu.gobblet-1.0.8.rpk",
+      "version": "1.0.9",
+      "file_name": "downloads/com.bantiaoyu.gobblet-1.0.9.rpk",
+      "versionCode": 10,
       "updatelogs": [
         {
           "version": "1.0.8",
@@ -72,9 +72,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.8",
-      "versionCode": 9,
-      "file_name": "com.bantiaoyu.gobblet-1.0.8.rpk",
+      "version": "1.0.9",
+      "file_name": "downloads/com.bantiaoyu.gobblet-1.0.9.rpk",
+      "versionCode": 10,
       "updatelogs": [
         {
           "version": "1.0.8",
